@@ -1,0 +1,17 @@
+# Python 缓存与编译产物
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 构建与打包产物
+build/
+dist/
+*.egg-info/
+
+# 工具生成的扫描结果
+scan_result.json
